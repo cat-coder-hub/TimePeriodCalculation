@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حساب الزمن الدوري ووحداته</string>
+    <string name="lbl">حساب الزمن الدوري</string>
+    <string name="button">احسب الزمن الدوري</string>
+    <string name="result">الزمن الدوري = </string>
+</resources>

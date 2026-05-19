@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#009688"
+    android:padding="10dp"
+    tools:context=".UnitConvertFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/lblll"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="100dp"
+            android:text="تحويل الزمن إلى وحدات مختلفة"
+            android:textColor="#000000"
+            android:textSize="30sp" />
+
+        <EditText
+            android:id="@+id/timeIn"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="50dp"
+            android:ems="10"
+            android:hint="أدخل قيمة الزمن بالثانية"
+            android:inputType="textPersonName"
+            android:textColor="#000000"
+            android:textDirection="rtl"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/unitIn"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="80dp"
+            android:ems="10"
+            android:hint="أدخل الوحدة المراد التحويل إليها"
+            android:inputType="textPersonName"
+            android:textColor="#000000"
+            android:textDirection="rtl"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/convertTime"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#2196F3"
+            android:text="حول الزمن إلى الوحدة المحددة"
+            android:textSize="24sp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">حساب الزمن الدوري ووحداته</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="lbl">Time Period Calculation</string>
+    <string name="button">Calculate Time Period</string>
+    <string name="result">Time Period = </string>
+</resources>
